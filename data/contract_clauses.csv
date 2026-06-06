@@ -1,0 +1,480 @@
+contract_id,contract_name,clause_index,text,clause_type
+1,Globex Corporation - Vendor Contract (v4),0,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+1,Globex Corporation - Vendor Contract (v4),1,All invoices submitted by the Vendor shall be paid by the Customer within 30 days of receipt of such invoice.,Payment
+1,Globex Corporation - Vendor Contract (v4),2,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+1,Globex Corporation - Vendor Contract (v4),3,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+1,Globex Corporation - Vendor Contract (v4),4,The Employee represents that their execution of this Agreement does not violate any prior non-compete or non-disclosure agreement.,Non-Compete
+1,Globex Corporation - Vendor Contract (v4),5,"Proprietary materials, trade secrets, and customer lists of the Disclosing Party shall remain the exclusive property of the Disclosing Party.",Confidentiality
+1,Globex Corporation - Vendor Contract (v4),6,This Agreement shall terminate automatically and immediately upon the insolvency or bankruptcy of either party.,Termination
+1,Globex Corporation - Vendor Contract (v4),7,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+1,Globex Corporation - Vendor Contract (v4),8,Each party agrees to hold all Confidential Information disclosed by the other party in strict confidence and use it only for the purposes of this Agreement.,Confidentiality
+1,Globex Corporation - Vendor Contract (v4),9,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+2,Umbrella Corp - Employment Contract (v2),0,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+2,Umbrella Corp - Employment Contract (v2),1,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+2,Umbrella Corp - Employment Contract (v2),2,"A non-refundable deposit of $50,000 shall be paid by the Client upon execution of this Agreement.",Payment
+2,Umbrella Corp - Employment Contract (v2),3,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+2,Umbrella Corp - Employment Contract (v2),4,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+2,Umbrella Corp - Employment Contract (v2),5,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+2,Umbrella Corp - Employment Contract (v2),6,Each party agrees to hold all Confidential Information disclosed by the other party in strict confidence and use it only for the purposes of this Agreement.,Confidentiality
+2,Umbrella Corp - Employment Contract (v2),7,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+2,Umbrella Corp - Employment Contract (v2),8,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 180 days.,Termination
+2,Umbrella Corp - Employment Contract (v2),9,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+3,Tyrell Corp - Non-Disclosure Agreement (v3),0,"Proprietary materials, trade secrets, and customer lists of the Disclosing Party shall remain the exclusive property of the Disclosing Party.",Confidentiality
+3,Tyrell Corp - Non-Disclosure Agreement (v3),1,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+3,Tyrell Corp - Non-Disclosure Agreement (v3),2,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+3,Tyrell Corp - Non-Disclosure Agreement (v3),3,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+3,Tyrell Corp - Non-Disclosure Agreement (v3),4,"This non-compete covenant applies to the Consultant in their capacity as a shareholder, partner, director, officer, employee, or agent of any competitor.",Non-Compete
+3,Tyrell Corp - Non-Disclosure Agreement (v3),5,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+3,Tyrell Corp - Non-Disclosure Agreement (v3),6,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+3,Tyrell Corp - Non-Disclosure Agreement (v3),7,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+3,Tyrell Corp - Non-Disclosure Agreement (v3),8,"The Client shall pay the Contractor the sum of $10,000 USD per month for the services provided under this Agreement.",Payment
+3,Tyrell Corp - Non-Disclosure Agreement (v3),9,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+3,Tyrell Corp - Non-Disclosure Agreement (v3),10,The restricted geographic territory for this non-compete obligation shall encompass the State of Texas and any area within 90 miles.,Non-Compete
+3,Tyrell Corp - Non-Disclosure Agreement (v3),11,"Proprietary materials, trade secrets, and customer lists of the Disclosing Party shall remain the exclusive property of the Disclosing Party.",Confidentiality
+4,Stark Industries - Consulting Agreement (v1),0,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+4,Stark Industries - Consulting Agreement (v1),1,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+4,Stark Industries - Consulting Agreement (v1),2,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+4,Stark Industries - Consulting Agreement (v1),3,"This Agreement shall be governed by, and construed in accordance with, the laws of the State of Washington, without regard to conflict of law principles.",General
+4,Stark Industries - Consulting Agreement (v1),4,"A non-refundable deposit of $10,000 shall be paid by the Client upon execution of this Agreement.",Payment
+4,Stark Industries - Consulting Agreement (v1),5,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+4,Stark Industries - Consulting Agreement (v1),6,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+4,Stark Industries - Consulting Agreement (v1),7,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+4,Stark Industries - Consulting Agreement (v1),8,"Proprietary materials, trade secrets, and customer lists of the Disclosing Party shall remain the exclusive property of the Disclosing Party.",Confidentiality
+5,Tyrell Corp - Non-Disclosure Agreement (v2),0,"This Agreement shall be governed by, and construed in accordance with, the laws of the State of Washington, without regard to conflict of law principles.",General
+5,Tyrell Corp - Non-Disclosure Agreement (v2),1,"Late payments shall accrue interest at a rate of 5% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+5,Tyrell Corp - Non-Disclosure Agreement (v2),2,"The total liability of the Contractor for any single claim arising under this contract shall be capped at $25,000.",Liability
+5,Tyrell Corp - Non-Disclosure Agreement (v2),3,"Upon termination of this Agreement, all licenses granted hereunder shall immediately cease, and the Service Provider shall return all client data.",Termination
+5,Tyrell Corp - Non-Disclosure Agreement (v2),4,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+5,Tyrell Corp - Non-Disclosure Agreement (v2),5,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+5,Tyrell Corp - Non-Disclosure Agreement (v2),6,The obligations of confidentiality under this Agreement shall survive the termination or expiration of this Agreement for a period of 14 years.,Confidentiality
+5,Tyrell Corp - Non-Disclosure Agreement (v2),7,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+5,Tyrell Corp - Non-Disclosure Agreement (v2),8,"The Employee agrees not to solicit, recruit, or hire any employees or independent contractors of the Employer for a period of 10 months after termination.",Non-Compete
+6,Hooli Corp - Consulting Agreement (v4),0,"Proprietary materials, trade secrets, and customer lists of the Disclosing Party shall remain the exclusive property of the Disclosing Party.",Confidentiality
+6,Hooli Corp - Consulting Agreement (v4),1,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+6,Hooli Corp - Consulting Agreement (v4),2,The restricted geographic territory for this non-compete obligation shall encompass the State of Texas and any area within 60 miles.,Non-Compete
+6,Hooli Corp - Consulting Agreement (v4),3,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+6,Hooli Corp - Consulting Agreement (v4),4,"In the event of a billing dispute, the Client must notify the Provider within 14 days, but shall pay any undisputed portion on time.",Payment
+6,Hooli Corp - Consulting Agreement (v4),5,"During the term of this Agreement and for 180 months thereafter, the Consultant shall not engage in any business that directly competes with the Client.",Non-Compete
+6,Hooli Corp - Consulting Agreement (v4),6,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 30 days.",Termination
+6,Hooli Corp - Consulting Agreement (v4),7,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+6,Hooli Corp - Consulting Agreement (v4),8,"Either party may terminate this Agreement at any time, with or without cause, upon 60 days prior written notice to the other party.",Termination
+6,Hooli Corp - Consulting Agreement (v4),9,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+7,Initech - Employment Contract (v2),0,"During the term of this Agreement and for 180 months thereafter, the Consultant shall not engage in any business that directly competes with the Client.",Non-Compete
+7,Initech - Employment Contract (v2),1,"The Employee agrees not to solicit, recruit, or hire any employees or independent contractors of the Employer for a period of 10 months after termination.",Non-Compete
+7,Initech - Employment Contract (v2),2,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+7,Initech - Employment Contract (v2),3,The Contractor shall submit bi-weekly invoices detailing the hours worked and tasks completed during the period.,Payment
+7,Initech - Employment Contract (v2),4,All payments under this Agreement shall be made in GBP unless otherwise agreed in writing by the parties.,Payment
+7,Initech - Employment Contract (v2),5,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+7,Initech - Employment Contract (v2),6,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+7,Initech - Employment Contract (v2),7,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 180 days.",Termination
+8,Cyberdyne Systems - Service Agreement (v1),0,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+8,Cyberdyne Systems - Service Agreement (v1),1,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+8,Cyberdyne Systems - Service Agreement (v1),2,All invoices submitted by the Vendor shall be paid by the Customer within 90 days of receipt of such invoice.,Payment
+8,Cyberdyne Systems - Service Agreement (v1),3,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 30 days of written request.,Confidentiality
+8,Cyberdyne Systems - Service Agreement (v1),4,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+8,Cyberdyne Systems - Service Agreement (v1),5,This Agreement shall terminate automatically and immediately upon the insolvency or bankruptcy of either party.,Termination
+8,Cyberdyne Systems - Service Agreement (v1),6,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+8,Cyberdyne Systems - Service Agreement (v1),7,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+8,Cyberdyne Systems - Service Agreement (v1),8,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+8,Cyberdyne Systems - Service Agreement (v1),9,The Company reserves the right to terminate this agreement immediately and without notice if the Employee is convicted of any felony or commits act of gross negligence.,Termination
+8,Cyberdyne Systems - Service Agreement (v1),10,"In the event of a billing dispute, the Client must notify the Provider within 30 days, but shall pay any undisputed portion on time.",Payment
+9,Tyrell Corp - Employment Contract (v2),0,"The limitations of liability set forth in this Section shall apply regardless of the form of action, whether in contract, tort, or otherwise.",Liability
+9,Tyrell Corp - Employment Contract (v2),1,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+9,Tyrell Corp - Employment Contract (v2),2,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+9,Tyrell Corp - Employment Contract (v2),3,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+9,Tyrell Corp - Employment Contract (v2),4,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+9,Tyrell Corp - Employment Contract (v2),5,"Late payments shall accrue interest at a rate of 15% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+9,Tyrell Corp - Employment Contract (v2),6,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 90 days of written request.,Confidentiality
+9,Tyrell Corp - Employment Contract (v2),7,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+9,Tyrell Corp - Employment Contract (v2),8,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+9,Tyrell Corp - Employment Contract (v2),9,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+10,Beta Solutions - Non-Disclosure Agreement (v2),0,"The Client shall pay the Contractor the sum of $1,000 USD per month for the services provided under this Agreement.",Payment
+10,Beta Solutions - Non-Disclosure Agreement (v2),1,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+10,Beta Solutions - Non-Disclosure Agreement (v2),2,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+10,Beta Solutions - Non-Disclosure Agreement (v2),3,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+10,Beta Solutions - Non-Disclosure Agreement (v2),4,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+10,Beta Solutions - Non-Disclosure Agreement (v2),5,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $1,000.",Termination
+10,Beta Solutions - Non-Disclosure Agreement (v2),6,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+10,Beta Solutions - Non-Disclosure Agreement (v2),7,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 30 days.,Termination
+10,Beta Solutions - Non-Disclosure Agreement (v2),8,The obligations of confidentiality under this Agreement shall survive the termination or expiration of this Agreement for a period of 30 years.,Confidentiality
+10,Beta Solutions - Non-Disclosure Agreement (v2),9,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+11,Cyberdyne Systems - Employment Contract (v3),0,The Employee represents that their execution of this Agreement does not violate any prior non-compete or non-disclosure agreement.,Non-Compete
+11,Cyberdyne Systems - Employment Contract (v3),1,"During the term of this Agreement and for 30 months thereafter, the Consultant shall not engage in any business that directly competes with the Client.",Non-Compete
+11,Cyberdyne Systems - Employment Contract (v3),2,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+11,Cyberdyne Systems - Employment Contract (v3),3,All invoices submitted by the Vendor shall be paid by the Customer within 10 days of receipt of such invoice.,Payment
+11,Cyberdyne Systems - Employment Contract (v3),4,"Either party may terminate this Agreement at any time, with or without cause, upon 30 days prior written notice to the other party.",Termination
+11,Cyberdyne Systems - Employment Contract (v3),5,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+11,Cyberdyne Systems - Employment Contract (v3),6,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+11,Cyberdyne Systems - Employment Contract (v3),7,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+12,Globex Corporation - Non-Disclosure Agreement (v4),0,Each party agrees to hold all Confidential Information disclosed by the other party in strict confidence and use it only for the purposes of this Agreement.,Confidentiality
+12,Globex Corporation - Non-Disclosure Agreement (v4),1,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+12,Globex Corporation - Non-Disclosure Agreement (v4),2,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+12,Globex Corporation - Non-Disclosure Agreement (v4),3,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 180 days.,Termination
+12,Globex Corporation - Non-Disclosure Agreement (v4),4,All payments under this Agreement shall be made in USD unless otherwise agreed in writing by the parties.,Payment
+12,Globex Corporation - Non-Disclosure Agreement (v4),5,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+12,Globex Corporation - Non-Disclosure Agreement (v4),6,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+12,Globex Corporation - Non-Disclosure Agreement (v4),7,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+12,Globex Corporation - Non-Disclosure Agreement (v4),8,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+12,Globex Corporation - Non-Disclosure Agreement (v4),9,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+12,Globex Corporation - Non-Disclosure Agreement (v4),10,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+13,Cyberdyne Systems - Employment Contract (v3),0,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+13,Cyberdyne Systems - Employment Contract (v3),1,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 30 days.",Termination
+13,Cyberdyne Systems - Employment Contract (v3),2,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+13,Cyberdyne Systems - Employment Contract (v3),3,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+13,Cyberdyne Systems - Employment Contract (v3),4,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+13,Cyberdyne Systems - Employment Contract (v3),5,The parties agree that a breach of this Confidentiality Clause will cause irreparable harm for which monetary damages alone would be inadequate.,Confidentiality
+13,Cyberdyne Systems - Employment Contract (v3),6,"A non-refundable deposit of $100,000 shall be paid by the Client upon execution of this Agreement.",Payment
+13,Cyberdyne Systems - Employment Contract (v3),7,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+14,Cyberdyne Systems - Software License Agreement (v3),0,"Upon termination of this Agreement, all licenses granted hereunder shall immediately cease, and the Service Provider shall return all client data.",Termination
+14,Cyberdyne Systems - Software License Agreement (v3),1,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+14,Cyberdyne Systems - Software License Agreement (v3),2,"A non-refundable deposit of $25,000 shall be paid by the Client upon execution of this Agreement.",Payment
+14,Cyberdyne Systems - Software License Agreement (v3),3,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 90 days of written request.,Confidentiality
+14,Cyberdyne Systems - Software License Agreement (v3),4,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+14,Cyberdyne Systems - Software License Agreement (v3),5,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+14,Cyberdyne Systems - Software License Agreement (v3),6,All payments under this Agreement shall be made in EUR unless otherwise agreed in writing by the parties.,Payment
+14,Cyberdyne Systems - Software License Agreement (v3),7,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 90 days of written request.,Confidentiality
+14,Cyberdyne Systems - Software License Agreement (v3),8,The Employee represents that their execution of this Agreement does not violate any prior non-compete or non-disclosure agreement.,Non-Compete
+14,Cyberdyne Systems - Software License Agreement (v3),9,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 60 days.,Termination
+14,Cyberdyne Systems - Software License Agreement (v3),10,"Nothing in this Agreement shall exclude or limit either party's liability for death, personal injury, fraud, or gross negligence.",Liability
+15,Initech - Service Agreement (v1),0,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+15,Initech - Service Agreement (v1),1,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+15,Initech - Service Agreement (v1),2,"Either party may terminate this Agreement at any time, with or without cause, upon 14 days prior written notice to the other party.",Termination
+15,Initech - Service Agreement (v1),3,"Except as explicitly provided herein, all services and deliverables are provided on an 'as-is' and 'as-available' basis without warranties of any kind.",Liability
+15,Initech - Service Agreement (v1),4,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+15,Initech - Service Agreement (v1),5,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+15,Initech - Service Agreement (v1),6,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+15,Initech - Service Agreement (v1),7,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+15,Initech - Service Agreement (v1),8,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+15,Initech - Service Agreement (v1),9,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+15,Initech - Service Agreement (v1),10,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+16,Beta Solutions - Software License Agreement (v1),0,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+16,Beta Solutions - Software License Agreement (v1),1,The Contractor shall submit bi-weekly invoices detailing the hours worked and tasks completed during the period.,Payment
+16,Beta Solutions - Software License Agreement (v1),2,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+16,Beta Solutions - Software License Agreement (v1),3,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+16,Beta Solutions - Software License Agreement (v1),4,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+16,Beta Solutions - Software License Agreement (v1),5,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+16,Beta Solutions - Software License Agreement (v1),6,"Upon termination of this Agreement, all licenses granted hereunder shall immediately cease, and the Service Provider shall return all client data.",Termination
+16,Beta Solutions - Software License Agreement (v1),7,"The limitations of liability set forth in this Section shall apply regardless of the form of action, whether in contract, tort, or otherwise.",Liability
+16,Beta Solutions - Software License Agreement (v1),8,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+16,Beta Solutions - Software License Agreement (v1),9,"The Employee agrees not to solicit, recruit, or hire any employees or independent contractors of the Employer for a period of 14 months after termination.",Non-Compete
+17,Wayne Enterprises - Consulting Agreement (v3),0,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+17,Wayne Enterprises - Consulting Agreement (v3),1,The Contractor shall submit bi-weekly invoices detailing the hours worked and tasks completed during the period.,Payment
+17,Wayne Enterprises - Consulting Agreement (v3),2,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+17,Wayne Enterprises - Consulting Agreement (v3),3,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+17,Wayne Enterprises - Consulting Agreement (v3),4,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+17,Wayne Enterprises - Consulting Agreement (v3),5,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+17,Wayne Enterprises - Consulting Agreement (v3),6,"A non-refundable deposit of $100,000 shall be paid by the Client upon execution of this Agreement.",Payment
+17,Wayne Enterprises - Consulting Agreement (v3),7,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+17,Wayne Enterprises - Consulting Agreement (v3),8,"This Agreement shall be governed by, and construed in accordance with, the laws of the State of Washington, without regard to conflict of law principles.",General
+18,Globex Corporation - Software License Agreement (v2),0,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+18,Globex Corporation - Software License Agreement (v2),1,All payments under this Agreement shall be made in EUR unless otherwise agreed in writing by the parties.,Payment
+18,Globex Corporation - Software License Agreement (v2),2,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+18,Globex Corporation - Software License Agreement (v2),3,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+18,Globex Corporation - Software License Agreement (v2),4,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+18,Globex Corporation - Software License Agreement (v2),5,"Following termination of this Agreement, the provisions of Sections regarding Confidentiality and Liability shall survive.",Termination
+18,Globex Corporation - Software License Agreement (v2),6,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+18,Globex Corporation - Software License Agreement (v2),7,This Agreement shall terminate automatically and immediately upon the insolvency or bankruptcy of either party.,Termination
+19,Hooli Corp - Non-Disclosure Agreement (v2),0,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+19,Hooli Corp - Non-Disclosure Agreement (v2),1,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+19,Hooli Corp - Non-Disclosure Agreement (v2),2,Any action arising out of or related to this Agreement must be brought within one (1) year after the cause of action accrues.,Liability
+19,Hooli Corp - Non-Disclosure Agreement (v2),3,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+19,Hooli Corp - Non-Disclosure Agreement (v2),4,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+19,Hooli Corp - Non-Disclosure Agreement (v2),5,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+19,Hooli Corp - Non-Disclosure Agreement (v2),6,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+19,Hooli Corp - Non-Disclosure Agreement (v2),7,"The limitations of liability set forth in this Section shall apply regardless of the form of action, whether in contract, tort, or otherwise.",Liability
+19,Hooli Corp - Non-Disclosure Agreement (v2),8,Each party agrees to hold all Confidential Information disclosed by the other party in strict confidence and use it only for the purposes of this Agreement.,Confidentiality
+19,Hooli Corp - Non-Disclosure Agreement (v2),9,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+20,Wayne Enterprises - Consulting Agreement (v1),0,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+20,Wayne Enterprises - Consulting Agreement (v1),1,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+20,Wayne Enterprises - Consulting Agreement (v1),2,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+20,Wayne Enterprises - Consulting Agreement (v1),3,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+20,Wayne Enterprises - Consulting Agreement (v1),4,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+20,Wayne Enterprises - Consulting Agreement (v1),5,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+20,Wayne Enterprises - Consulting Agreement (v1),6,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+20,Wayne Enterprises - Consulting Agreement (v1),7,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+21,Hooli Corp - Software License Agreement (v3),0,The restricted geographic territory for this non-compete obligation shall encompass the State of Delaware and any area within 180 miles.,Non-Compete
+21,Hooli Corp - Software License Agreement (v3),1,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $25,000.",Termination
+21,Hooli Corp - Software License Agreement (v3),2,"Either party may terminate this Agreement at any time, with or without cause, upon 30 days prior written notice to the other party.",Termination
+21,Hooli Corp - Software License Agreement (v3),3,"The Client shall pay the Contractor the sum of $5,000 EUR per month for the services provided under this Agreement.",Payment
+21,Hooli Corp - Software License Agreement (v3),4,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+21,Hooli Corp - Software License Agreement (v3),5,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+21,Hooli Corp - Software License Agreement (v3),6,"In the event of a billing dispute, the Client must notify the Provider within 30 days, but shall pay any undisputed portion on time.",Payment
+21,Hooli Corp - Software License Agreement (v3),7,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+22,Stark Industries - Non-Disclosure Agreement (v2),0,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+22,Stark Industries - Non-Disclosure Agreement (v2),1,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+22,Stark Industries - Non-Disclosure Agreement (v2),2,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+22,Stark Industries - Non-Disclosure Agreement (v2),3,The Contractor shall submit bi-weekly invoices detailing the hours worked and tasks completed during the period.,Payment
+22,Stark Industries - Non-Disclosure Agreement (v2),4,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+22,Stark Industries - Non-Disclosure Agreement (v2),5,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+22,Stark Industries - Non-Disclosure Agreement (v2),6,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+22,Stark Industries - Non-Disclosure Agreement (v2),7,The Company reserves the right to terminate this agreement immediately and without notice if the Employee is convicted of any felony or commits act of gross negligence.,Termination
+22,Stark Industries - Non-Disclosure Agreement (v2),8,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+22,Stark Industries - Non-Disclosure Agreement (v2),9,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+22,Stark Industries - Non-Disclosure Agreement (v2),10,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+22,Stark Industries - Non-Disclosure Agreement (v2),11,"Upon termination of this Agreement, all licenses granted hereunder shall immediately cease, and the Service Provider shall return all client data.",Termination
+23,Globex Corporation - Employment Contract (v3),0,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 90 days.",Termination
+23,Globex Corporation - Employment Contract (v3),1,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+23,Globex Corporation - Employment Contract (v3),2,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+23,Globex Corporation - Employment Contract (v3),3,"Late payments shall accrue interest at a rate of 15% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+23,Globex Corporation - Employment Contract (v3),4,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+23,Globex Corporation - Employment Contract (v3),5,All invoices submitted by the Vendor shall be paid by the Customer within 14 days of receipt of such invoice.,Payment
+23,Globex Corporation - Employment Contract (v3),6,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+23,Globex Corporation - Employment Contract (v3),7,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+23,Globex Corporation - Employment Contract (v3),8,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+23,Globex Corporation - Employment Contract (v3),9,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+23,Globex Corporation - Employment Contract (v3),10,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+24,Stark Industries - Software License Agreement (v3),0,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+24,Stark Industries - Software License Agreement (v3),1,All payments under this Agreement shall be made in GBP unless otherwise agreed in writing by the parties.,Payment
+24,Stark Industries - Software License Agreement (v3),2,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+24,Stark Industries - Software License Agreement (v3),3,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+24,Stark Industries - Software License Agreement (v3),4,"Upon termination of this Agreement, all licenses granted hereunder shall immediately cease, and the Service Provider shall return all client data.",Termination
+24,Stark Industries - Software License Agreement (v3),5,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+24,Stark Industries - Software License Agreement (v3),6,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+24,Stark Industries - Software License Agreement (v3),7,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+25,Wayne Enterprises - Service Agreement (v3),0,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+25,Wayne Enterprises - Service Agreement (v3),1,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+25,Wayne Enterprises - Service Agreement (v3),2,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+25,Wayne Enterprises - Service Agreement (v3),3,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 10 days.,Termination
+25,Wayne Enterprises - Service Agreement (v3),4,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+25,Wayne Enterprises - Service Agreement (v3),5,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+25,Wayne Enterprises - Service Agreement (v3),6,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+25,Wayne Enterprises - Service Agreement (v3),7,The obligations of confidentiality under this Agreement shall survive the termination or expiration of this Agreement for a period of 14 years.,Confidentiality
+25,Wayne Enterprises - Service Agreement (v3),8,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+25,Wayne Enterprises - Service Agreement (v3),9,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+26,Acme Corp - Consulting Agreement (v4),0,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+26,Acme Corp - Consulting Agreement (v4),1,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+26,Acme Corp - Consulting Agreement (v4),2,The parties agree that a breach of this Confidentiality Clause will cause irreparable harm for which monetary damages alone would be inadequate.,Confidentiality
+26,Acme Corp - Consulting Agreement (v4),3,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+26,Acme Corp - Consulting Agreement (v4),4,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+26,Acme Corp - Consulting Agreement (v4),5,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+26,Acme Corp - Consulting Agreement (v4),6,"Late payments shall accrue interest at a rate of 1.5% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+26,Acme Corp - Consulting Agreement (v4),7,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 90 days.",Termination
+26,Acme Corp - Consulting Agreement (v4),8,The restricted geographic territory for this non-compete obligation shall encompass the State of Florida and any area within 10 miles.,Non-Compete
+26,Acme Corp - Consulting Agreement (v4),9,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+26,Acme Corp - Consulting Agreement (v4),10,"This Agreement shall be governed by, and construed in accordance with, the laws of the State of California, without regard to conflict of law principles.",General
+27,Initech - Vendor Contract (v1),0,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+27,Initech - Vendor Contract (v1),1,"The limitations of liability set forth in this Section shall apply regardless of the form of action, whether in contract, tort, or otherwise.",Liability
+27,Initech - Vendor Contract (v1),2,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+27,Initech - Vendor Contract (v1),3,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+27,Initech - Vendor Contract (v1),4,All invoices submitted by the Vendor shall be paid by the Customer within 90 days of receipt of such invoice.,Payment
+27,Initech - Vendor Contract (v1),5,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+27,Initech - Vendor Contract (v1),6,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+27,Initech - Vendor Contract (v1),7,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $25,000.",Termination
+27,Initech - Vendor Contract (v1),8,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+27,Initech - Vendor Contract (v1),9,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 90 days.",Termination
+28,Hooli Corp - Employment Contract (v2),0,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+28,Hooli Corp - Employment Contract (v2),1,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+28,Hooli Corp - Employment Contract (v2),2,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 90 days.",Termination
+28,Hooli Corp - Employment Contract (v2),3,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+28,Hooli Corp - Employment Contract (v2),4,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+28,Hooli Corp - Employment Contract (v2),5,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+28,Hooli Corp - Employment Contract (v2),6,Neither party may assign or transfer this Agreement or any of its rights hereunder without the prior written consent of the other party.,General
+28,Hooli Corp - Employment Contract (v2),7,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+28,Hooli Corp - Employment Contract (v2),8,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+28,Hooli Corp - Employment Contract (v2),9,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),0,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),1,"Upon termination of this Agreement, all licenses granted hereunder shall immediately cease, and the Service Provider shall return all client data.",Termination
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),2,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),3,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),4,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),5,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),6,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),7,The Contractor shall submit bi-weekly invoices detailing the hours worked and tasks completed during the period.,Payment
+29,Wayne Enterprises - Non-Disclosure Agreement (v2),8,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+30,Hooli Corp - Service Agreement (v2),0,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+30,Hooli Corp - Service Agreement (v2),1,All invoices submitted by the Vendor shall be paid by the Customer within 180 days of receipt of such invoice.,Payment
+30,Hooli Corp - Service Agreement (v2),2,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+30,Hooli Corp - Service Agreement (v2),3,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $25,000.",Termination
+30,Hooli Corp - Service Agreement (v2),4,"Following termination of this Agreement, the provisions of Sections regarding Confidentiality and Liability shall survive.",Termination
+30,Hooli Corp - Service Agreement (v2),5,"The total liability of the Contractor for any single claim arising under this contract shall be capped at $1,000.",Liability
+30,Hooli Corp - Service Agreement (v2),6,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+30,Hooli Corp - Service Agreement (v2),7,"This non-compete covenant applies to the Consultant in their capacity as a shareholder, partner, director, officer, employee, or agent of any competitor.",Non-Compete
+31,Wayne Enterprises - Vendor Contract (v4),0,"The limitations of liability set forth in this Section shall apply regardless of the form of action, whether in contract, tort, or otherwise.",Liability
+31,Wayne Enterprises - Vendor Contract (v4),1,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+31,Wayne Enterprises - Vendor Contract (v4),2,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+31,Wayne Enterprises - Vendor Contract (v4),3,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 10 days.",Termination
+31,Wayne Enterprises - Vendor Contract (v4),4,"During the term of this Agreement and for 30 months thereafter, the Consultant shall not engage in any business that directly competes with the Client.",Non-Compete
+31,Wayne Enterprises - Vendor Contract (v4),5,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 14 days.,Termination
+31,Wayne Enterprises - Vendor Contract (v4),6,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+31,Wayne Enterprises - Vendor Contract (v4),7,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+32,Stark Industries - Consulting Agreement (v1),0,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+32,Stark Industries - Consulting Agreement (v1),1,"Except as explicitly provided herein, all services and deliverables are provided on an 'as-is' and 'as-available' basis without warranties of any kind.",Liability
+32,Stark Industries - Consulting Agreement (v1),2,The Company reserves the right to terminate this agreement immediately and without notice if the Employee is convicted of any felony or commits act of gross negligence.,Termination
+32,Stark Industries - Consulting Agreement (v1),3,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+32,Stark Industries - Consulting Agreement (v1),4,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+32,Stark Industries - Consulting Agreement (v1),5,The Receiving Party shall limit access to the Disclosing Party's Confidential Information to those employees who have a legitimate need to know.,Confidentiality
+32,Stark Industries - Consulting Agreement (v1),6,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+32,Stark Industries - Consulting Agreement (v1),7,"The Employee agrees not to solicit, recruit, or hire any employees or independent contractors of the Employer for a period of 90 months after termination.",Non-Compete
+32,Stark Industries - Consulting Agreement (v1),8,Each party agrees to hold all Confidential Information disclosed by the other party in strict confidence and use it only for the purposes of this Agreement.,Confidentiality
+32,Stark Industries - Consulting Agreement (v1),9,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+33,Tyrell Corp - Software License Agreement (v2),0,"Late payments shall accrue interest at a rate of 2% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+33,Tyrell Corp - Software License Agreement (v2),1,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+33,Tyrell Corp - Software License Agreement (v2),2,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+33,Tyrell Corp - Software License Agreement (v2),3,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 30 days.",Termination
+33,Tyrell Corp - Software License Agreement (v2),4,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+33,Tyrell Corp - Software License Agreement (v2),5,"The Client shall pay the Contractor the sum of $10,000 GBP per month for the services provided under this Agreement.",Payment
+33,Tyrell Corp - Software License Agreement (v2),6,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+33,Tyrell Corp - Software License Agreement (v2),7,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+33,Tyrell Corp - Software License Agreement (v2),8,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 90 days.",Termination
+33,Tyrell Corp - Software License Agreement (v2),9,"The total liability of the Contractor for any single claim arising under this contract shall be capped at $10,000.",Liability
+34,Umbrella Corp - Non-Disclosure Agreement (v4),0,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+34,Umbrella Corp - Non-Disclosure Agreement (v4),1,"Following termination of this Agreement, the provisions of Sections regarding Confidentiality and Liability shall survive.",Termination
+34,Umbrella Corp - Non-Disclosure Agreement (v4),2,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+34,Umbrella Corp - Non-Disclosure Agreement (v4),3,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+34,Umbrella Corp - Non-Disclosure Agreement (v4),4,Any action arising out of or related to this Agreement must be brought within one (1) year after the cause of action accrues.,Liability
+34,Umbrella Corp - Non-Disclosure Agreement (v4),5,"Late payments shall accrue interest at a rate of 5% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+34,Umbrella Corp - Non-Disclosure Agreement (v4),6,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+34,Umbrella Corp - Non-Disclosure Agreement (v4),7,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+34,Umbrella Corp - Non-Disclosure Agreement (v4),8,"Nothing in this Agreement shall exclude or limit either party's liability for death, personal injury, fraud, or gross negligence.",Liability
+34,Umbrella Corp - Non-Disclosure Agreement (v4),9,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+35,Acme Corp - Vendor Contract (v3),0,"A non-refundable deposit of $5,000 shall be paid by the Client upon execution of this Agreement.",Payment
+35,Acme Corp - Vendor Contract (v3),1,"This non-compete covenant applies to the Consultant in their capacity as a shareholder, partner, director, officer, employee, or agent of any competitor.",Non-Compete
+35,Acme Corp - Vendor Contract (v3),2,"The Client shall pay the Contractor the sum of $25,000 USD per month for the services provided under this Agreement.",Payment
+35,Acme Corp - Vendor Contract (v3),3,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+35,Acme Corp - Vendor Contract (v3),4,Any action arising out of or related to this Agreement must be brought within one (1) year after the cause of action accrues.,Liability
+35,Acme Corp - Vendor Contract (v3),5,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+35,Acme Corp - Vendor Contract (v3),6,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+35,Acme Corp - Vendor Contract (v3),7,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+35,Acme Corp - Vendor Contract (v3),8,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+35,Acme Corp - Vendor Contract (v3),9,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+35,Acme Corp - Vendor Contract (v3),10,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+36,Wayne Enterprises - Consulting Agreement (v2),0,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 14 days.",Termination
+36,Wayne Enterprises - Consulting Agreement (v2),1,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+36,Wayne Enterprises - Consulting Agreement (v2),2,"Following termination of this Agreement, the provisions of Sections regarding Confidentiality and Liability shall survive.",Termination
+36,Wayne Enterprises - Consulting Agreement (v2),3,The restricted geographic territory for this non-compete obligation shall encompass the State of Delaware and any area within 180 miles.,Non-Compete
+36,Wayne Enterprises - Consulting Agreement (v2),4,Neither party may assign or transfer this Agreement or any of its rights hereunder without the prior written consent of the other party.,General
+36,Wayne Enterprises - Consulting Agreement (v2),5,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+36,Wayne Enterprises - Consulting Agreement (v2),6,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+36,Wayne Enterprises - Consulting Agreement (v2),7,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+37,Initech - Consulting Agreement (v4),0,Any action arising out of or related to this Agreement must be brought within one (1) year after the cause of action accrues.,Liability
+37,Initech - Consulting Agreement (v4),1,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+37,Initech - Consulting Agreement (v4),2,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+37,Initech - Consulting Agreement (v4),3,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $10,000.",Termination
+37,Initech - Consulting Agreement (v4),4,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 90 days of written request.,Confidentiality
+37,Initech - Consulting Agreement (v4),5,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+37,Initech - Consulting Agreement (v4),6,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+37,Initech - Consulting Agreement (v4),7,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment
+38,Umbrella Corp - Employment Contract (v2),0,The parties agree that a breach of this Confidentiality Clause will cause irreparable harm for which monetary damages alone would be inadequate.,Confidentiality
+38,Umbrella Corp - Employment Contract (v2),1,Neither party may assign or transfer this Agreement or any of its rights hereunder without the prior written consent of the other party.,General
+38,Umbrella Corp - Employment Contract (v2),2,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+38,Umbrella Corp - Employment Contract (v2),3,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 10 days.",Termination
+38,Umbrella Corp - Employment Contract (v2),4,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+38,Umbrella Corp - Employment Contract (v2),5,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+38,Umbrella Corp - Employment Contract (v2),6,The parties agree that a breach of this Confidentiality Clause will cause irreparable harm for which monetary damages alone would be inadequate.,Confidentiality
+38,Umbrella Corp - Employment Contract (v2),7,All invoices submitted by the Vendor shall be paid by the Customer within 90 days of receipt of such invoice.,Payment
+38,Umbrella Corp - Employment Contract (v2),8,"Except as explicitly provided herein, all services and deliverables are provided on an 'as-is' and 'as-available' basis without warranties of any kind.",Liability
+39,Globex Corporation - Software License Agreement (v4),0,"Following termination of this Agreement, the provisions of Sections regarding Confidentiality and Liability shall survive.",Termination
+39,Globex Corporation - Software License Agreement (v4),1,The parties agree that a breach of this Confidentiality Clause will cause irreparable harm for which monetary damages alone would be inadequate.,Confidentiality
+39,Globex Corporation - Software License Agreement (v4),2,"Except as explicitly provided herein, all services and deliverables are provided on an 'as-is' and 'as-available' basis without warranties of any kind.",Liability
+39,Globex Corporation - Software License Agreement (v4),3,"Nothing in this Agreement shall exclude or limit either party's liability for death, personal injury, fraud, or gross negligence.",Liability
+39,Globex Corporation - Software License Agreement (v4),4,All payments under this Agreement shall be made in EUR unless otherwise agreed in writing by the parties.,Payment
+39,Globex Corporation - Software License Agreement (v4),5,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+39,Globex Corporation - Software License Agreement (v4),6,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+39,Globex Corporation - Software License Agreement (v4),7,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+40,Cyberdyne Systems - Consulting Agreement (v4),0,"In the event of a billing dispute, the Client must notify the Provider within 10 days, but shall pay any undisputed portion on time.",Payment
+40,Cyberdyne Systems - Consulting Agreement (v4),1,Neither party may assign or transfer this Agreement or any of its rights hereunder without the prior written consent of the other party.,General
+40,Cyberdyne Systems - Consulting Agreement (v4),2,"In the event of a billing dispute, the Client must notify the Provider within 90 days, but shall pay any undisputed portion on time.",Payment
+40,Cyberdyne Systems - Consulting Agreement (v4),3,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+40,Cyberdyne Systems - Consulting Agreement (v4),4,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+40,Cyberdyne Systems - Consulting Agreement (v4),5,The maximum aggregate liability of the Vendor under this Agreement shall not exceed the total fees paid by the Customer in the preceding twelve (12) months.,Liability
+40,Cyberdyne Systems - Consulting Agreement (v4),6,The Contractor shall not perform similar services for any direct competitor of the Client during the active term of this contract.,Non-Compete
+40,Cyberdyne Systems - Consulting Agreement (v4),7,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+40,Cyberdyne Systems - Consulting Agreement (v4),8,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 180 days of written request.,Confidentiality
+40,Cyberdyne Systems - Consulting Agreement (v4),9,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+41,Wayne Enterprises - Service Agreement (v3),0,The restricted geographic territory for this non-compete obligation shall encompass the State of Washington and any area within 180 miles.,Non-Compete
+41,Wayne Enterprises - Service Agreement (v3),1,This contract may be terminated by mutual written agreement of both parties at any time.,Termination
+41,Wayne Enterprises - Service Agreement (v3),2,"A non-refundable deposit of $25,000 shall be paid by the Client upon execution of this Agreement.",Payment
+41,Wayne Enterprises - Service Agreement (v3),3,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+41,Wayne Enterprises - Service Agreement (v3),4,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+41,Wayne Enterprises - Service Agreement (v3),5,Any action arising out of or related to this Agreement must be brought within one (1) year after the cause of action accrues.,Liability
+41,Wayne Enterprises - Service Agreement (v3),6,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+41,Wayne Enterprises - Service Agreement (v3),7,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+41,Wayne Enterprises - Service Agreement (v3),8,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+41,Wayne Enterprises - Service Agreement (v3),9,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+42,Wayne Enterprises - Employment Contract (v2),0,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+42,Wayne Enterprises - Employment Contract (v2),1,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+42,Wayne Enterprises - Employment Contract (v2),2,All invoices submitted by the Vendor shall be paid by the Customer within 10 days of receipt of such invoice.,Payment
+42,Wayne Enterprises - Employment Contract (v2),3,All written Confidential Information shall be returned to the Disclosing Party or destroyed within 90 days of written request.,Confidentiality
+42,Wayne Enterprises - Employment Contract (v2),4,"Except as explicitly provided herein, all services and deliverables are provided on an 'as-is' and 'as-available' basis without warranties of any kind.",Liability
+42,Wayne Enterprises - Employment Contract (v2),5,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+42,Wayne Enterprises - Employment Contract (v2),6,"Upon termination or expiration of this contract, the Client shall pay all outstanding fees accrued up to the date of termination within 90 days.",Termination
+43,Initech - Software License Agreement (v4),0,The Customer assumes all responsibility and liability for decisions made based on the data provided by the software platform.,Liability
+43,Initech - Software License Agreement (v4),1,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+43,Initech - Software License Agreement (v4),2,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+43,Initech - Software License Agreement (v4),3,This Agreement shall terminate automatically and immediately upon the insolvency or bankruptcy of either party.,Termination
+43,Initech - Software License Agreement (v4),4,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+43,Initech - Software License Agreement (v4),5,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+43,Initech - Software License Agreement (v4),6,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+43,Initech - Software License Agreement (v4),7,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+43,Initech - Software License Agreement (v4),8,All invoices submitted by the Vendor shall be paid by the Customer within 180 days of receipt of such invoice.,Payment
+43,Initech - Software License Agreement (v4),9,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+43,Initech - Software License Agreement (v4),10,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 14 days.,Termination
+44,Acme Corp - Vendor Contract (v1),0,A breach of the non-solicitation covenants shall entitle the Employer to recover damages and seek a restraining order.,Non-Compete
+44,Acme Corp - Vendor Contract (v1),1,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 10 days.,Termination
+44,Acme Corp - Vendor Contract (v1),2,The obligations of confidentiality under this Agreement shall survive the termination or expiration of this Agreement for a period of 90 years.,Confidentiality
+44,Acme Corp - Vendor Contract (v1),3,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+44,Acme Corp - Vendor Contract (v1),4,All payments under this Agreement shall be made in EUR unless otherwise agreed in writing by the parties.,Payment
+44,Acme Corp - Vendor Contract (v1),5,No party shall disclose the terms or existence of this Agreement to any third party without the prior written consent of the other party.,Confidentiality
+44,Acme Corp - Vendor Contract (v1),6,"Neither party shall be liable for any failure or delay in performance due to circumstances beyond their reasonable control, including acts of God.",Liability
+45,Hooli Corp - Non-Disclosure Agreement (v3),0,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+45,Hooli Corp - Non-Disclosure Agreement (v3),1,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+45,Hooli Corp - Non-Disclosure Agreement (v3),2,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+45,Hooli Corp - Non-Disclosure Agreement (v3),3,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+45,Hooli Corp - Non-Disclosure Agreement (v3),4,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+45,Hooli Corp - Non-Disclosure Agreement (v3),5,"Nothing in this Agreement shall exclude or limit either party's liability for death, personal injury, fraud, or gross negligence.",Liability
+45,Hooli Corp - Non-Disclosure Agreement (v3),6,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+45,Hooli Corp - Non-Disclosure Agreement (v3),7,The obligations of confidentiality under this Agreement shall survive the termination or expiration of this Agreement for a period of 60 years.,Confidentiality
+45,Hooli Corp - Non-Disclosure Agreement (v3),8,The parties agree that a breach of this Confidentiality Clause will cause irreparable harm for which monetary damages alone would be inadequate.,Confidentiality
+45,Hooli Corp - Non-Disclosure Agreement (v3),9,Either party may terminate this Agreement immediately upon written notice if the other party breaches any material term and fails to cure such breach within 14 days.,Termination
+46,Hooli Corp - Software License Agreement (v4),0,"The Client shall pay the Contractor the sum of $25,000 USD per month for the services provided under this Agreement.",Payment
+46,Hooli Corp - Software License Agreement (v4),1,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+46,Hooli Corp - Software License Agreement (v4),2,"If any court of competent jurisdiction finds any provision of this Non-Compete Section to be overly broad, it shall be modified to the minimum extent necessary.",Non-Compete
+46,Hooli Corp - Software License Agreement (v4),3,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+46,Hooli Corp - Software License Agreement (v4),4,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+46,Hooli Corp - Software License Agreement (v4),5,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+46,Hooli Corp - Software License Agreement (v4),6,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+46,Hooli Corp - Software License Agreement (v4),7,The Company reserves the right to terminate this agreement immediately and without notice if the Employee is convicted of any felony or commits act of gross negligence.,Termination
+46,Hooli Corp - Software License Agreement (v4),8,"The Client agrees to indemnify, defend, and hold harmless the Service Provider from any claims arising out of the Client's use of the deliverables.",Liability
+46,Hooli Corp - Software License Agreement (v4),9,The restricted geographic territory for this non-compete obligation shall encompass the State of Delaware and any area within 14 miles.,Non-Compete
+47,Cyberdyne Systems - Vendor Contract (v2),0,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $50,000.",Termination
+47,Cyberdyne Systems - Vendor Contract (v2),1,"A non-refundable deposit of $5,000 shall be paid by the Client upon execution of this Agreement.",Payment
+47,Cyberdyne Systems - Vendor Contract (v2),2,"The relationship of the parties is that of independent contractors, and nothing herein shall create a partnership, joint venture, or agency.",General
+47,Cyberdyne Systems - Vendor Contract (v2),3,"The total liability of the Contractor for any single claim arising under this contract shall be capped at $10,000.",Liability
+47,Cyberdyne Systems - Vendor Contract (v2),4,The Employee agrees not to solicit or attempt to divert any current customers or clients of the Company for competitive purposes.,Non-Compete
+47,Cyberdyne Systems - Vendor Contract (v2),5,"In the event of a breach of this Confidentiality section, the Disclosing Party shall be entitled to seek injunctive relief in addition to monetary damages.",Confidentiality
+47,Cyberdyne Systems - Vendor Contract (v2),6,The failure of either party to enforce any right or provision of this Agreement shall not constitute a waiver of such right or provision.,General
+47,Cyberdyne Systems - Vendor Contract (v2),7,"Nothing in this Agreement shall exclude or limit either party's liability for death, personal injury, fraud, or gross negligence.",Liability
+47,Cyberdyne Systems - Vendor Contract (v2),8,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+48,Hooli Corp - Vendor Contract (v4),0,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+48,Hooli Corp - Vendor Contract (v4),1,Payment for all deliverables shall be made via wire transfer to the bank account specified by the Service Provider.,Payment
+48,Hooli Corp - Vendor Contract (v4),2,"The limitations of liability set forth in this Section shall apply regardless of the form of action, whether in contract, tort, or otherwise.",Liability
+48,Hooli Corp - Vendor Contract (v4),3,"No amendment, modification, or waiver of any provision of this Agreement shall be effective unless in writing and signed by both parties.",General
+48,Hooli Corp - Vendor Contract (v4),4,"Proprietary materials, trade secrets, and customer lists of the Disclosing Party shall remain the exclusive property of the Disclosing Party.",Confidentiality
+48,Hooli Corp - Vendor Contract (v4),5,"The Employee agrees not to solicit, recruit, or hire any employees or independent contractors of the Employer for a period of 60 months after termination.",Non-Compete
+48,Hooli Corp - Vendor Contract (v4),6,The Employee represents that their execution of this Agreement does not violate any prior non-compete or non-disclosure agreement.,Non-Compete
+48,Hooli Corp - Vendor Contract (v4),7,All notices required under this Agreement shall be in writing and delivered by registered mail or recognized courier to the addresses listed herein.,General
+48,Hooli Corp - Vendor Contract (v4),8,"This Agreement shall be governed by, and construed in accordance with, the laws of the State of Texas, without regard to conflict of law principles.",General
+48,Hooli Corp - Vendor Contract (v4),9,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $5,000.",Termination
+49,Cyberdyne Systems - Service Agreement (v1),0,"The fees specified in Exhibit A are exclusive of all taxes, which shall be the sole responsibility of the Client.",Payment
+49,Cyberdyne Systems - Service Agreement (v1),1,"This Agreement will commence on the Effective Date and remain in effect for a period of one (1) year, unless terminated earlier in accordance with this Section.",Termination
+49,Cyberdyne Systems - Service Agreement (v1),2,Confidential Information shall not include information that is already in the public domain or was independently developed without breach of this Agreement.,Confidentiality
+49,Cyberdyne Systems - Service Agreement (v1),3,"In no event shall either party be liable to the other for any indirect, incidental, special, punitive, or consequential damages, including loss of profits.",Liability
+49,Cyberdyne Systems - Service Agreement (v1),4,The Company reserves the right to terminate this agreement immediately and without notice if the Employee is convicted of any felony or commits act of gross negligence.,Termination
+49,Cyberdyne Systems - Service Agreement (v1),5,The obligations of confidentiality under this Agreement shall survive the termination or expiration of this Agreement for a period of 90 years.,Confidentiality
+49,Cyberdyne Systems - Service Agreement (v1),6,"Late payments shall accrue interest at a rate of 15% per month, or the maximum rate permitted by law, whichever is lower.",Payment
+49,Cyberdyne Systems - Service Agreement (v1),7,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+49,Cyberdyne Systems - Service Agreement (v1),8,The headings in this Agreement are for convenience of reference only and shall not affect its interpretation or construction.,General
+49,Cyberdyne Systems - Service Agreement (v1),9,"This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one instrument.",General
+49,Cyberdyne Systems - Service Agreement (v1),10,Any action arising out of or related to this Agreement must be brought within one (1) year after the cause of action accrues.,Liability
+49,Cyberdyne Systems - Service Agreement (v1),11,The Employee represents that their execution of this Agreement does not violate any prior non-compete or non-disclosure agreement.,Non-Compete
+50,Wayne Enterprises - Software License Agreement (v4),0,"The Employee agrees not to solicit, recruit, or hire any employees or independent contractors of the Employer for a period of 10 months after termination.",Non-Compete
+50,Wayne Enterprises - Software License Agreement (v4),1,This Agreement does not grant the Receiving Party any license or ownership rights in the Disclosing Party's Confidential Information.,Confidentiality
+50,Wayne Enterprises - Software License Agreement (v4),2,Each party agrees to hold all Confidential Information disclosed by the other party in strict confidence and use it only for the purposes of this Agreement.,Confidentiality
+50,Wayne Enterprises - Software License Agreement (v4),3,"If a party terminates this Agreement for convenience, the terminating party shall pay a cancellation fee of $100,000.",Termination
+50,Wayne Enterprises - Software License Agreement (v4),4,The Consultant acknowledges that the restrictions in this Section are reasonable and necessary to protect the Client's legitimate business interests.,Non-Compete
+50,Wayne Enterprises - Software License Agreement (v4),5,"This Agreement constitutes the entire agreement between the parties and supersedes all prior proposals, agreements, or understandings.",General
+50,Wayne Enterprises - Software License Agreement (v4),6,"The Client shall pay the Contractor the sum of $10,000 GBP per month for the services provided under this Agreement.",Payment
+50,Wayne Enterprises - Software License Agreement (v4),7,"If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.",General
+50,Wayne Enterprises - Software License Agreement (v4),8,"The total liability of the Contractor for any single claim arising under this contract shall be capped at $50,000.",Liability
+50,Wayne Enterprises - Software License Agreement (v4),9,"Except as explicitly provided herein, all services and deliverables are provided on an 'as-is' and 'as-available' basis without warranties of any kind.",Liability
+50,Wayne Enterprises - Software License Agreement (v4),10,The Consultant shall be reimbursed for all reasonable out-of-pocket travel and lodging expenses approved in advance.,Payment

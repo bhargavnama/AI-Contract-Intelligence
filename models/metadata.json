@@ -1,0 +1,35 @@
+{
+    "label_map": {
+        "Non-Compete": 0,
+        "Payment": 1,
+        "General": 2,
+        "Liability": 3,
+        "Confidentiality": 4,
+        "Termination": 5
+    },
+    "inverse_label_map": {
+        "0": "Non-Compete",
+        "1": "Payment",
+        "2": "General",
+        "3": "Liability",
+        "4": "Confidentiality",
+        "5": "Termination"
+    },
+    "max_len": 40,
+    "embedding_dim": 64,
+    "num_heads": 4,
+    "metrics": {
+        "baseline": {
+            "accuracy": 0.9895833333333334,
+            "precision": 0.9902777777777777,
+            "recall": 0.9895833333333334,
+            "f1_score": 0.989641807003475
+        },
+        "attention": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0
+        }
+    }
+}
